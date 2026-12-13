@@ -1,23 +1,17 @@
-/* ── PAC-MAN · Global Styles ── */
-
 html, body {
   margin: 0;
   height: 100%;
   background: #05050f;
   overflow: hidden;
 }
-
 body {
   display: flex;
   align-items: center;
   justify-content: center;
 }
-
 canvas {
-  /* 560:620 비율 유지하며 화면에 맞게 */
+  height: min(100vh, 100vw);
   width: auto;
-  height: min(100vh, calc(100vw * 620 / 560));
-  max-width: 100vw;
   background: #000;
   image-rendering: pixelated;
   touch-action: none;
